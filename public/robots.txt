@@ -20,7 +20,9 @@ Disallow: /*?*fbclid*
 Disallow: /*?*gclid*
 
 # Crawlers: obey crawl-friendly sitemap
+# sitemap.xml is an index; sitemap-pages.xml holds the actual page URLs.
 Sitemap: https://bansify.com/sitemap.xml
+Sitemap: https://bansify.com/sitemap-pages.xml
 
 # Host directive (legacy Bing support — canonical is via link rel=canonical + 301 in _redirects)
 Host: https://bansify.com

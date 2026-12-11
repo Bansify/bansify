@@ -51,6 +51,11 @@
   Content-Type: application/xml
   X-Robots-Tag: all
 
+/sitemap-pages.xml
+  Cache-Control: public, max-age=3600
+  Content-Type: application/xml
+  X-Robots-Tag: all
+
 /robots.txt
   Cache-Control: public, max-age=3600
   Content-Type: text/plain
