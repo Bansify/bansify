@@ -25,10 +25,10 @@ export const DocsPage: React.FC = () => {
         product you want to run.
       </p>
 
-      <ol className="mt-5 max-w-2xl space-y-2 text-sm text-zinc-600 dark:text-zinc-400">
-        <li><b className="text-zinc-900 dark:text-white">1.</b> Read the quickstart to run a Bansify app locally.</li>
-        <li><b className="text-zinc-900 dark:text-white">2.</b> Register your app against Bansify Accounts with the PKCE flow.</li>
-        <li><b className="text-zinc-900 dark:text-white">3.</b> Deploy your Worker and point the front end at it.</li>
+      <ol className="mt-5 max-w-2xl space-y-2 text-sm text-zinc-600 dark:text-zinc-400 list-decimal list-inside">
+        <li>Read the quickstart to run a Bansify app locally.</li>
+        <li>Register your app against Bansify Accounts with the PKCE flow.</li>
+        <li>Deploy your Worker and point the front end at it.</li>
       </ol>
 
       <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
