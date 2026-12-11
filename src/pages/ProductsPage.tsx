@@ -73,6 +73,12 @@ export const ProductsPage: React.FC = () => {
         Every Bansify app, web and Android, on one account.
       </p>
 
+      <p className="text-sm text-zinc-600 dark:text-zinc-400 mt-3 max-w-2xl leading-relaxed">
+        Bansify ships two kinds of product: web apps that open at their own bansify.com subdomain,
+        and Android apps distributed as signed APK releases from each project on GitHub. Both use
+        the same Bansify Account, so a sign-in on one carries to the rest.
+      </p>
+
       <section className="mt-7">
         <h2 className="text-sm font-semibold text-zinc-900 dark:text-white">Web · {web.length}</h2>
         {render(web)}
@@ -81,6 +87,48 @@ export const ProductsPage: React.FC = () => {
       <section className="mt-8">
         <h2 className="text-sm font-semibold text-zinc-900 dark:text-white">Android · {android.length}</h2>
         {render(android)}
+      </section>
+
+      <section className="mt-10 max-w-2xl">
+        <h2 className="text-base font-semibold text-zinc-900 dark:text-white">How the apps fit together</h2>
+        <p className="text-sm text-zinc-600 dark:text-zinc-400 mt-2 leading-relaxed">
+          Bansify Accounts is the identity hub. Every other product asks Accounts for a token using
+          OAuth 2.0 with PKCE, so an app receives a scoped token and never sees your password. Mail,
+          Drive, Pay, AI, Meet, Notes, GitPlus and the Browser all accept that one token, which is why
+          a single sign-in covers the whole ecosystem.
+        </p>
+        <p className="text-sm text-zinc-600 dark:text-zinc-400 mt-2 leading-relaxed">
+          The web apps are static front ends on Cloudflare Pages, and each one talks to its own
+          Cloudflare Worker API. Android builds are signed release APKs built from the same source
+          that is public on GitHub.
+        </p>
+      </section>
+
+      <section className="mt-8 max-w-2xl">
+        <h2 className="text-base font-semibold text-zinc-900 dark:text-white">Common questions</h2>
+        <dl className="mt-3 space-y-4">
+          <div>
+            <dt className="text-sm font-semibold text-zinc-900 dark:text-white">Do I need a separate account for each app?</dt>
+            <dd className="text-sm text-zinc-600 dark:text-zinc-400 mt-1">
+              No. One Bansify Account works across every product; signing in once on accounts.bansify.com
+              covers Mail, Drive, Pay, AI, Meet, Notes and the rest.
+            </dd>
+          </div>
+          <div>
+            <dt className="text-sm font-semibold text-zinc-900 dark:text-white">Where do the Android builds come from?</dt>
+            <dd className="text-sm text-zinc-600 dark:text-zinc-400 mt-1">
+              Each Android app publishes signed release APKs on its own GitHub release page, and the
+              Download button above points straight at that project.
+            </dd>
+          </div>
+          <div>
+            <dt className="text-sm font-semibold text-zinc-900 dark:text-white">Is Bansify open source?</dt>
+            <dd className="text-sm text-zinc-600 dark:text-zinc-400 mt-1">
+              Yes. The source for every web app, Android app and API worker is public at
+              github.com/Bansify.
+            </dd>
+          </div>
+        </dl>
       </section>
     </div>
   );
