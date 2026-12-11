@@ -35,9 +35,13 @@ export const SolutionsPage: React.FC<{ onNavigate: (p: string) => void }> = ({ o
       </div>
 
       <div className="mt-6 text-center">
-        <button onClick={() => onNavigate('contact')} className="px-5 py-2 rounded-full bg-[#0494f4] text-white text-sm font-medium hover:bg-[#0077cd] cursor-pointer">
+        <a href="/contact" onClick={(e) => {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+          e.preventDefault();
+          onNavigate('contact');
+        }} className="px-5 py-2 rounded-full bg-[#0494f4] text-white text-sm font-medium hover:bg-[#0077cd]">
           Contact for demo <ArrowRight className="w-4 h-4 inline ml-1" />
-        </button>
+        </a>
       </div>
     </div>
   );

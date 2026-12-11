@@ -8,7 +8,10 @@
   Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
   Cross-Origin-Opener-Policy: same-origin
   Cross-Origin-Resource-Policy: cross-origin
-  Link: <https://bansify.com/>; rel="canonical"
+  # NOTE: do not send a page-wide `Link: <https://bansify.com/>; rel="canonical"` here.
+  # It applied to every route, so /products, /docs, /ecosystem, /company and /contact
+  # each told Google they were duplicates of the homepage. The per-route canonical
+  # lives in index.html and is updated by the router.
   Cache-Control: no-cache
 
 /assets/brand/*

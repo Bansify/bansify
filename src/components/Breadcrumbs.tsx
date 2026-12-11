@@ -21,13 +21,19 @@ export const Breadcrumbs: React.FC<{ items: Crumb[]; onNavigate?: (path: string)
                   {c.name}
                 </span>
               ) : (
-                <button
-                  onClick={() => onNavigate?.(c.path!)}
-                  className="hover:text-[#0494f4] hover:underline flex items-center gap-1 cursor-pointer text-left"
+                <a
+                  href={c.path}
+                  onClick={(e) => {
+                    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return;
+                    if (!onNavigate) return;
+                    e.preventDefault();
+                    onNavigate(c.path!);
+                  }}
+                  className="hover:text-[#0494f4] hover:underline flex items-center gap-1 text-left"
                 >
                   {isHome ? <Home className="w-3 h-3" /> : null}
                   {c.name}
-                </button>
+                </a>
               )}
             </li>
           );

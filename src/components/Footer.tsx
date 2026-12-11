@@ -1,6 +1,7 @@
 import React from 'react';
 import { Github, BookOpen } from 'lucide-react';
 import { COMPANY_INFO } from '../data/companyData';
+import { NavAnchor } from './NavAnchor';
 
 export const Footer: React.FC<{ onNavigate: (page: string) => void }> = ({ onNavigate }) => {
   return (
@@ -12,11 +13,12 @@ export const Footer: React.FC<{ onNavigate: (page: string) => void }> = ({ onNav
           <span className="hidden sm:inline">Jaipur, Rajasthan, India</span>
         </div>
         <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+          <NavAnchor page="ecosystem" onNavigate={onNavigate} className="hover:underline">Ecosystem</NavAnchor>
+          <NavAnchor page="products" onNavigate={onNavigate} className="hover:underline">Products</NavAnchor>
           <a href="https://docs.bansify.com" target="_blank" rel="noreferrer" className="hover:underline inline-flex items-center gap-1"><BookOpen className="w-3 h-3" /> Docs</a>
           <a href="https://github.com/Bansify" target="_blank" rel="noreferrer" className="hover:underline inline-flex items-center gap-1"><Github className="w-3 h-3" /> GitHub</a>
-          <button onClick={() => onNavigate('company')} className="hover:underline cursor-pointer">About</button>
-          <button onClick={() => onNavigate('contact')} className="hover:underline cursor-pointer">Contact</button>
-          <a href="https://www.bansify.com" target="_blank" rel="noreferrer" className="hover:underline">www.bansify.com</a>
+          <NavAnchor page="company" onNavigate={onNavigate} className="hover:underline">About</NavAnchor>
+          <NavAnchor page="contact" onNavigate={onNavigate} className="hover:underline">Contact</NavAnchor>
         </div>
       </div>
     </footer>

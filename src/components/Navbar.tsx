@@ -5,6 +5,7 @@ import { openGothwadAccountMenu, avatarColorFor, initialsFromAccount } from '../
 import { ACCOUNTS_WEB_ORIGIN, ACCOUNTS_API_ORIGIN, buildSignInUrl, buildAccountSlotPath } from '../config/brand';
 import { signOutGothwadSlot, switchGothwadAccountSlot } from '../lib/gothwadSso';
 import { useTheme as useThemeCtx } from '../context/ThemeContext';
+import { NavAnchor } from './NavAnchor';
 
 interface NavbarProps {
   activePage: string;
@@ -75,19 +76,20 @@ export const Navbar: React.FC<NavbarProps> = ({ activePage, onNavigate }) => {
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-4">
         <div className="flex items-center gap-4">
           {!isHome && (
-            <button onClick={() => onNavigate('home')} className="flex items-center gap-2 cursor-pointer" aria-label="Bansify home">
+            <NavAnchor page="home" onNavigate={onNavigate} className="flex items-center gap-2" ariaLabel="Bansify home">
               <Logo size="sm" imageSrc="/assets/brand/logo.png" />
-            </button>
+            </NavAnchor>
           )}
           <nav className="hidden sm:flex items-center gap-4 text-[13px] text-zinc-600 dark:text-zinc-400">
-            <button onClick={() => onNavigate('company')} className="hover:underline cursor-pointer">About</button>
+            <NavAnchor page="company" onNavigate={onNavigate} className="hover:underline">About</NavAnchor>
             <a href="https://store.bansify.com" target="_blank" rel="noreferrer" className="hover:underline">Store</a>
           </nav>
         </div>
 
         <nav className="flex items-center gap-1 sm:gap-3 text-[13px]">
-          <button onClick={() => onNavigate('ecosystem')} className="hidden sm:inline hover:underline cursor-pointer text-zinc-700 dark:text-zinc-300">Ecosystem</button>
-          <button onClick={() => onNavigate('docs')} className="hidden sm:inline hover:underline cursor-pointer text-zinc-700 dark:text-zinc-300">Docs</button>
+          <NavAnchor page="ecosystem" onNavigate={onNavigate} className="hidden sm:inline hover:underline text-zinc-700 dark:text-zinc-300">Ecosystem</NavAnchor>
+          <NavAnchor page="products" onNavigate={onNavigate} className="hidden sm:inline hover:underline text-zinc-700 dark:text-zinc-300">Products</NavAnchor>
+          <NavAnchor page="docs" onNavigate={onNavigate} className="hidden sm:inline hover:underline text-zinc-700 dark:text-zinc-300">Docs</NavAnchor>
           <a href="https://github.com/Bansify" target="_blank" rel="noreferrer" className="hidden sm:inline-flex items-center gap-1 hover:underline text-zinc-700 dark:text-zinc-300">GitHub</a>
 
           {/* Auth-aware right end: Google rule — Sign in only when anonymous, else avatar */}
