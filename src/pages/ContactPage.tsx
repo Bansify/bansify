@@ -8,7 +8,7 @@ export const ContactPage: React.FC = () => {
     <div className="max-w-[800px] mx-auto px-4 sm:px-6 py-6 sm:py-8">
       <Breadcrumbs items={[{ name: 'Contact', path: '/contact' }]} />
       <h1 className="text-2xl font-bold text-zinc-900 dark:text-white">Contact</h1>
-      <p className="text-sm text-zinc-600 dark:text-zinc-400 mt-1">We reply in 2–4 hours.</p>
+      <p className="text-sm text-zinc-600 dark:text-zinc-400 mt-1">We reply in 2-4 hours.</p>
 
       <div className="mt-6 space-y-3">
         {[

@@ -45,7 +45,7 @@ to its Pages project.
 2. Confirm the Pages deployment finished.
 3. Smoke-check: `https://bansify.com`, `/ecosystem`, a deep link refresh
    (`/products` reloaded directly), and `https://www.bansify.com` redirecting to apex.
-4. If the logo or icons changed, hard-refresh once — favicons are cached aggressively by
+4. If the logo or icons changed, hard-refresh once - favicons are cached aggressively by
    browsers even with cache-busting headers.
 
 ## Rollback

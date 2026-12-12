@@ -44,7 +44,7 @@ Content is data, not markup:
 | `src/data/companyData.ts` | company facts for the company page and the structured data |
 | `src/config/brand.ts` | domain and Accounts URLs, overridable with `VITE_*` variables |
 
-Adding a product means editing `apps.ts` (plus `dock.ts` if it belongs in the strip) — no
+Adding a product means editing `apps.ts` (plus `dock.ts` if it belongs in the strip) - no
 component change.
 
 ## Theme

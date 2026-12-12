@@ -59,20 +59,20 @@ type PageMeta = {
   jsonLdExtra?: Record<string, unknown> | null;
 };
 
-// Exhaustive per-route meta — 55-60 char titles, 150-160 char descriptions, brand included
+// Exhaustive per-route meta - 55-60 char titles, 150-160 char descriptions, brand included
 const PAGE_META: Record<string, PageMeta> = {
   home: {
-    title: 'Bansify — Official Website | Sovereign Software from India',
+    title: 'Bansify - Official Website | Sovereign Software from India',
     description:
-      'Official site of Bansify — Jaipur-based sovereign collective. One account for Mail, Drive, Meet, Store, Tube, GrixChat, Indogram, Browser, Education, AI & Docs.',
+      'Official site of Bansify - Jaipur-based sovereign collective. One account for Mail, Drive, Meet, Store, Tube, GrixChat, Indogram, Browser, Education, AI & Docs.',
     keywords:
       'Bansify, bansify.com, gothwadtech official, Pawan Bansify, sovereign software India, Bansify Browser, Bansify Accounts',
     breadcrumbs: [{ name: 'Home', path: '/' }],
   },
   ecosystem: {
-    title: 'Bansify Ecosystem — All Products & Direct Links | Bansify',
+    title: 'Bansify Ecosystem - All Products & Direct Links | Bansify',
     description:
-      'Browse the full Bansify ecosystem — Accounts, Mail, Drive, Meet, Tube, Browser, GrixChat, Indogram, Launcher, Education, AI & more with live links.',
+      'Browse the full Bansify ecosystem - Accounts, Mail, Drive, Meet, Tube, Browser, GrixChat, Indogram, Launcher, Education, AI & more with live links.',
     keywords:
       'Bansify ecosystem, Bansify products, bansify.com products, Bansify Mail, Bansify Drive, Bansify Tube, GrixChat, Indogram',
     breadcrumbs: [
@@ -85,7 +85,7 @@ const PAGE_META: Record<string, PageMeta> = {
     },
   },
   products: {
-    title: 'Products — Browser, GrixChat, Indogram | Bansify',
+    title: 'Products - Browser, GrixChat, Indogram | Bansify',
     description:
       'Sovereign apps by Bansify: Browser (11.8 MB, 75% less RAM), GrixChat (<15ms), Indogram (200k members) plus Mail, Drive, Meet & Tube.',
     keywords:
@@ -96,7 +96,7 @@ const PAGE_META: Record<string, PageMeta> = {
     ],
   },
   solutions: {
-    title: 'Solutions — School ERP, Restaurant POS & Enterprise | Bansify',
+    title: 'Solutions - School ERP, Restaurant POS & Enterprise | Bansify',
     description:
       'Solutions for Bharat: School ERP, Restaurant POS & ordering, Kirana billing & Khata, Business CRM & custom sovereign browser engines.',
     keywords:
@@ -107,9 +107,9 @@ const PAGE_META: Record<string, PageMeta> = {
     ],
   },
   docs: {
-    title: 'Docs — Developer Documentation | Bansify',
+    title: 'Docs - Developer Documentation | Bansify',
     description:
-      'Bansify developer docs: Accounts OAuth PKCE, Mail REST, Tube web, GrixChat, Meet, Cloudflare deploy — source-cited guides.',
+      'Bansify developer docs: Accounts OAuth PKCE, Mail REST, Tube web, GrixChat, Meet, Cloudflare deploy - source-cited guides.',
     keywords:
       'Bansify docs, Bansify documentation, docs.bansify.com, Bansify Accounts OAuth, Bansify Mail API',
     breadcrumbs: [
@@ -118,7 +118,7 @@ const PAGE_META: Record<string, PageMeta> = {
     ],
   },
   company: {
-    title: 'Company — Leadership & Aatmanirbhar Mission | Bansify',
+    title: 'Company - Leadership & Aatmanirbhar Mission | Bansify',
     description:
       'About Bansify: mission to build sovereign tech for India. Leadership by Pawan Bansify & CEO Yuvkesh Meena from Jaipur, Rajasthan.',
     keywords:
@@ -129,9 +129,9 @@ const PAGE_META: Record<string, PageMeta> = {
     ],
   },
   contact: {
-    title: 'Contact — Talk to Bansify | Support & Business',
+    title: 'Contact - Talk to Bansify | Support & Business',
     description:
-      'Contact Bansify: contact@bansify.com, +91 73399 04665 WhatsApp/Call. Business, support, help & media desks — reply in 2-4 hours.',
+      'Contact Bansify: contact@bansify.com, +91 73399 04665 WhatsApp/Call. Business, support, help & media desks - reply in 2-4 hours.',
     keywords:
       'contact Bansify, Bansify phone, Bansify support, Bansify help, pawan@bansify.com, contact@bansify.com',
     breadcrumbs: [
@@ -287,7 +287,7 @@ function AppContent() {
     setMeta('meta[name="robots"]', 'content', 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1');
     setMeta('meta[name="googlebot"]', 'content', 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1');
 
-    // JSON-LD — WebPage + Breadcrumb for every route
+    // JSON-LD - WebPage + Breadcrumb for every route
     upsertJsonLd('ld-webpage-dynamic', buildWebPageJsonLd(activePage, meta, canonical));
     upsertJsonLd('ld-breadcrumb-dynamic', buildBreadcrumbJsonLd(meta.breadcrumbs));
 
@@ -297,7 +297,7 @@ function AppContent() {
         '@context': 'https://schema.org',
         '@type': 'ItemList',
         '@id': `${canonical}#products`,
-        name: 'Bansify Ecosystem — All Products',
+        name: 'Bansify Ecosystem - All Products',
         description: 'Complete list of Bansify products: Accounts, Mail, Drive, Meet, Tube, Browser, GrixChat, Indogram, Launcher, Manager, Education, AI and more.',
         numberOfItems: 25,
         itemListElement: [

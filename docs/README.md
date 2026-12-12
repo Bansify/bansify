@@ -1,4 +1,4 @@
-# Documentation — bansify.com
+# Documentation - bansify.com
 
 The official Bansify website: a Vite + React 19 single-page app that lists every Bansify
 product, links each one to its live subdomain, and carries the shared account entry point.
@@ -18,7 +18,7 @@ product, links each one to its live subdomain, and carries the shared account en
 ## Rules
 
 1. **Assets are generated, not drawn.** The logo, favicons and social image all come from
-   the master set in `Bansify/storage` — see [BRANDING.md](BRANDING.md).
+   the master set in `Bansify/storage` - see [BRANDING.md](BRANDING.md).
 2. **One responsibility per page.** Build steps stay in BUILD.md, SEO tags stay in SEO.md.
 3. **No secrets here.** The site is static; anything sensitive belongs in the Worker, never
    in this repo.

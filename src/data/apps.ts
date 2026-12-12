@@ -77,7 +77,7 @@ function android(id: string, name: string, summary: string, repo: string, asset:
 }
 
 export const APPS: AppEntry[] = [
-  // ——— Web ———
+  // --- Web ---
   web('accounts', 'Bansify Accounts', 'One identity, one sign-in for every Bansify product.', 'accounts', Fingerprint, 'bg-orange-500', { badge: 'Identity' }),
   web('mail', 'Bansify Mail', 'Fast webmail for your @bansify.com address.', 'mail', Mail, 'bg-[#0494f4]', { badge: 'Core' }),
   web('drive', 'Bansify Drive', 'Files, folders and sharing in the cloud.', 'drive', HardDrive, 'bg-emerald-500', { badge: 'Core' }),
@@ -91,7 +91,7 @@ export const APPS: AppEntry[] = [
   web('pwparent', 'PW Parent', 'Attendance, marks and batches for parents.', 'pwparent', GraduationCap, 'bg-teal-500'),
   web('www', 'Official Website', 'Everything Bansify, in one place.', 'www', LayoutGrid, 'bg-[#0494f4]'),
 
-  // ——— Android ———
+  // --- Android ---
   android('mailapp', 'Bansify Mail', 'The same inbox as webmail, on your phone.', 'mailapp', 'BansifyMail-v1.0.54-Release.apk', Mail, 'bg-[#0494f4]'),
   android('accountsapp', 'Bansify Accounts', 'Sign in once and manage every account on the device.', 'accountsapp', 'BansifyAccounts-v1.0.13-Release.apk', Fingerprint, 'bg-orange-500'),
   android('storeapp', 'Kiwi Store', 'Install and update apps, built for India.', 'storeapp', 'KiwiStore-v1.0.23-Release.apk', ShoppingBag, 'bg-emerald-500'),
@@ -118,7 +118,7 @@ export const WEB_APPS = PUBLIC_APPS.filter((app) => app.platform === 'web');
 export const ANDROID_APPS = PUBLIC_APPS.filter((app) => app.platform === 'android');
 
 /**
- * Direct APK download — no GitHub page in between. The store resolves the repo's
+ * Direct APK download - no GitHub page in between. The store resolves the repo's
  * newest release, so these links never pin a version and cannot go stale.
  */
 export function downloadUrl(app: AppEntry): string | undefined {

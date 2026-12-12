@@ -4,7 +4,7 @@ import React from 'react';
  * Real, crawlable links for in-site navigation.
  *
  * Every internal route used to be a `<button onClick>`, which Googlebot cannot
- * follow — that is why /ecosystem, /products, /docs, /company and /contact were
+ * follow - that is why /ecosystem, /products, /docs, /company and /contact were
  * reported as "URL is unknown to Google". An anchor keeps SPA navigation (click
  * is intercepted) while giving crawlers an href and giving users a real URL to
  * open in a new tab.

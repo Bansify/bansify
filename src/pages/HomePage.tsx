@@ -14,13 +14,13 @@ import { openGothwadAccountMenu } from '../lib/accountMenuWidget';
 
 type Filter = 'home' | 'all' | 'web' | 'android';
 
-/** Hero cards for the home feed — offers, launches and featured products. */
+/** Hero cards for the home feed - offers, launches and featured products. */
 const HEROES = [
   {
     id: 'mail-pro',
     eyebrow: 'Limited offer',
     title: 'Bansify Mail, now on every device',
-    body: 'One inbox, one account — web, Android and TV. Free for the first year.',
+    body: 'One inbox, one account - web, Android and TV. Free for the first year.',
     cta: 'Open Mail',
     href: 'https://mail.bansify.com',
     tone: 'from-[#0494f4] via-[#0a6fd8] to-[#053b74]',
@@ -29,7 +29,7 @@ const HEROES = [
     id: 'meet',
     eyebrow: 'New launch',
     title: 'Bansify Meet is live',
-    body: 'HD calls, screen share and whiteboard — no install, no plugin.',
+    body: 'HD calls, screen share and whiteboard - no install, no plugin.',
     cta: 'Start a meeting',
     href: 'https://meet.bansify.com',
     tone: 'from-[#0f766e] via-[#0b5d57] to-[#062e2b]',
@@ -46,7 +46,7 @@ const HEROES = [
   {
     id: 'pay',
     eyebrow: 'Billing',
-    title: 'Bansify Pay — one bill',
+    title: 'Bansify Pay - one bill',
     body: 'Plans and add-ons across every product, on a single invoice.',
     cta: 'See plans',
     href: 'https://pay.bansify.com',

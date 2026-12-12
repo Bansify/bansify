@@ -102,12 +102,12 @@ async function fetchBounded(url: string, init: RequestInit, timeoutMs = DEFAULT_
   }
 }
 
-// Try candidates in order — mirrors Drive/Mail where each app has its own Worker at its subdomain
+// Try candidates in order - mirrors Drive/Mail where each app has its own Worker at its subdomain
 // Website apex has no Worker yet, so we fall back to Drive/Mail which DO have CORS for bansify.com + e2b.app
 const ME_CANDIDATES = [
-  "https://drive.bansify.com/api/me", // Drive Worker — allows bansify.com and *.bansify.com
-  "https://mail.bansify.com/api/session?meta=0", // Mail identity — same CORS policy
-  `${ACCOUNTS_API_ORIGIN}/api/auth/me`, // Accounts API — authoritative session
+  "https://drive.bansify.com/api/me", // Drive Worker - allows bansify.com and *.bansify.com
+  "https://mail.bansify.com/api/session?meta=0", // Mail identity - same CORS policy
+  `${ACCOUNTS_API_ORIGIN}/api/auth/me`, // Accounts API - authoritative session
 ];
 
 async function fetchOneMe(candidate: string, authuser: number): Promise<{ res: Response | null; err?: any }> {
@@ -129,7 +129,7 @@ export async function fetchGothwadSession(authuser = 0): Promise<FetchMeResult> 
       continue; // try next candidate
     }
     if (!res) continue;
-    // Handle redirect / HTML as "try next" — not a real JSON API
+    // Handle redirect / HTML as "try next" - not a real JSON API
     if (res.type === "opaqueredirect" || (res as any).redirected || (res.status >= 300 && res.status < 400)) {
       continue;
     }
@@ -152,7 +152,7 @@ export async function fetchGothwadSession(authuser = 0): Promise<FetchMeResult> 
         : [normalizeClientAccount({ ...user, id: data.activeId || "a", authuser: data.authuser ?? authuser }, 0)];
       return { status: "authenticated", authenticated: true, activeId: String(data.activeId || accounts[0]?.id || "a"), authuser: Number.isInteger(data.authuser) ? Number(data.authuser) : authuser, user, accounts, errorKind: "none", errorMessage: null };
     }
-    // Anonymous is a valid answer — stop trying candidates
+    // Anonymous is a valid answer - stop trying candidates
     if (res.status === 200 || res.status === 401) {
       // Mail returns 200 with authenticated:false, Drive returns 401 when no cookie
       if (data && data.authenticated === false) {
@@ -169,11 +169,11 @@ export async function fetchGothwadSession(authuser = 0): Promise<FetchMeResult> 
       }
     }
     if (res.status >= 500) {
-      // try next candidate before giving up — one Worker might be down
+      // try next candidate before giving up - one Worker might be down
       lastError = data?.message || `HTTP ${res.status}`;
       continue;
     }
-    // Unknown shape — try next
+    // Unknown shape - try next
   }
   // All candidates failed
   if (lastError) {
@@ -188,7 +188,7 @@ export async function fetchGothwadSession(authuser = 0): Promise<FetchMeResult> 
 
 export const fetchSsoMe = fetchGothwadSession;
 
-// Helpers for switch / signout — try relative then drive fallback
+// Helpers for switch / signout - try relative then drive fallback
 async function postWithFallback(path: string, body: string, authuser: number): Promise<{ ok: boolean; error?: string }> {
   const candidates = [
     `https://drive.bansify.com${path}`,
@@ -202,7 +202,7 @@ async function postWithFallback(path: string, body: string, authuser: number): P
       if (ct.includes("application/json")) {
         const data: any = await res.json().catch(() => null);
         if (res.ok && data?.ok !== false) return { ok: true };
-        // 409 conflict etc — don't fallback, surface error
+        // 409 conflict etc - don't fallback, surface error
         if (res.status === 409 || res.status === 401) return { ok: false, error: data?.message || `Switch failed (${res.status})` };
         if (!res.ok) continue; // try next candidate
       } else if (res.ok) return { ok: true };

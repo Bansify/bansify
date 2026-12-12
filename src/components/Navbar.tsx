@@ -92,7 +92,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activePage, onNavigate }) => {
           <NavAnchor page="docs" onNavigate={onNavigate} className="hidden sm:inline hover:underline text-zinc-700 dark:text-zinc-300">Docs</NavAnchor>
           <a href="https://github.com/Bansify" target="_blank" rel="noreferrer" className="hidden sm:inline-flex items-center gap-1 hover:underline text-zinc-700 dark:text-zinc-300">GitHub</a>
 
-          {/* Auth-aware right end: Google rule — Sign in only when anonymous, else avatar */}
+          {/* Auth-aware right end: Google rule - Sign in only when anonymous, else avatar */}
           {loading ? (
             <span className="w-8 h-8 rounded-full bg-zinc-100 dark:bg-zinc-800 animate-pulse" aria-hidden="true" />
           ) : authenticated && data?.user ? (

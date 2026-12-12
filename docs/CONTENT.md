@@ -4,10 +4,10 @@ All copy lives in data files, so adding a product is an edit, not a component ch
 
 ## Adding a product
 
-1. **`src/data/apps.ts`** — add an entry: name, one-line description, subdomain, category,
+1. **`src/data/apps.ts`** - add an entry: name, one-line description, subdomain, category,
    GitHub repo, icon. Match the shape of the neighbours exactly.
-2. **`src/data/dock.ts`** — add it to the ecosystem strip if it belongs there.
-3. **`src/data/nav.ts`** — only if the product gets a top-level page on this site.
+2. **`src/data/dock.ts`** - add it to the ecosystem strip if it belongs there.
+3. **`src/data/nav.ts`** - only if the product gets a top-level page on this site.
 4. Run `npm run verify`.
 
 ## Copy rules
@@ -27,5 +27,5 @@ Change a fact once, there.
 ## Images
 
 - Product icons: square PNG, transparent or on `#0494F4`, at least 512×512.
-- Never render text as an image — it breaks SEO, translation and dark mode.
+- Never render text as an image - it breaks SEO, translation and dark mode.
 - Keep the page light: images are the usual weight problem on a directory page.

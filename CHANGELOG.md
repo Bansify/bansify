@@ -6,7 +6,7 @@ All notable changes to the Bansify website. Format follows
 ## [Unreleased]
 
 ### Added
-- `docs/` — architecture, build, deployment, branding, SEO and content guides.
+- `docs/` - architecture, build, deployment, branding, SEO and content guides.
 - `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, this changelog.
 
 ### Changed

@@ -2,13 +2,13 @@
 
 ## Before you start
 
-- Read [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) — pages are data-driven, so most content
+- Read [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) - pages are data-driven, so most content
   changes never touch a component.
 - Run the site once: `npm install && npm run dev` (see [docs/BUILD.md](docs/BUILD.md)).
 
 ## Ground rules
 
-1. **Assets come from the master set.** Never redraw the logo — see
+1. **Assets come from the master set.** Never redraw the logo - see
    [docs/BRANDING.md](docs/BRANDING.md).
 2. **No secrets in the repo.** This is a static site; anything sensitive belongs in a Worker.
 3. **English only**, sentence case in the UI.
@@ -38,7 +38,7 @@ brand: apply the official logo to favicons and og:image
 
 - [ ] `npm run verify` passes (typecheck + build)
 - [ ] new route added to `ROUTES`, `public/sitemap.xml` and the nav where it belongs
-- [ ] links checked — every subdomain resolves
+- [ ] links checked - every subdomain resolves
 - [ ] screenshots for any visual change, light **and** dark theme
 - [ ] docs updated in the same PR when behaviour changes
 - [ ] no secrets, no generated `dist/`

@@ -3,7 +3,7 @@
 ## Our commitment
 
 This project should be a place where anyone can contribute without being harassed or
-dismissed — regardless of age, body size, disability, ethnicity, gender identity or
+dismissed - regardless of age, body size, disability, ethnicity, gender identity or
 expression, level of experience, nationality, appearance, race, religion or sexual identity
 and orientation.
 

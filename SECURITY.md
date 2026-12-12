@@ -23,6 +23,6 @@ Only the current `main` deployment is supported.
 
 ## Secrets
 
-- Nothing sensitive belongs in this repo or in `VITE_*` variables — everything prefixed
+- Nothing sensitive belongs in this repo or in `VITE_*` variables - everything prefixed
   `VITE_` is compiled into the public bundle.
 - If a value leaks, rotate it first, then remove it from the history.

@@ -14,7 +14,7 @@ lives in `index.html`; the per-route title, description and breadcrumbs are set 
 - Icon links: `favicon.ico`, 16/32/48 PNGs, `logo.svg`, Apple touch icon, `mask-icon`
 - JSON-LD: `Organization`, `WebSite` (+ `SearchAction`), `WebPage`, `BreadcrumbList`,
   `ItemList` of products, `FAQPage` where the page shows an FAQ
-- `<link rel="preload" as="image" href="/assets/brand/logo.png">` — the hero mark
+- `<link rel="preload" as="image" href="/assets/brand/logo.png">` - the hero mark
 
 ## Per route, from `App.tsx`
 
@@ -50,7 +50,7 @@ Adding a page means adding it to `ROUTES` **and** to `public/sitemap.xml`.
 ## Checklist after a content change
 
 - [ ] new route added to `ROUTES`, `sitemap.xml` and the navbar/footer where it belongs
-- [ ] title ≤ 60 characters, description 120–160
+- [ ] title ≤ 60 characters, description 120-160
 - [ ] `og:image` still 512×512 and reachable
 - [ ] structured data still validates (Rich Results test)
 - [ ] `robots.txt` still points at the sitemap

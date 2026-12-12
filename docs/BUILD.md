@@ -24,7 +24,7 @@ Pages publishes.
 
 ## Environment variables
 
-All optional — the defaults point at production.
+All optional - the defaults point at production.
 
 | Variable | Default | Effect |
 |---|---|---|
@@ -49,5 +49,5 @@ dist/
 ## Known local issue
 
 On a machine with ~2 GB RAM the Vite build can abort with
-`WebAssembly.instantiate(): Out of memory` — that is Tailwind 4's compiler, not the site
+`WebAssembly.instantiate(): Out of memory` - that is Tailwind 4's compiler, not the site
 code. Build on a larger machine or in CI.

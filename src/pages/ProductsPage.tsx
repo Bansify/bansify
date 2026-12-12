@@ -28,7 +28,7 @@ const Logo: React.FC<{ app: AppEntry }> = ({ app }) => {
 };
 
 /**
- * Products is the same catalogue as the home page — one source of truth in
+ * Products is the same catalogue as the home page - one source of truth in
  * `data/apps.ts`, so no page can drift or advertise numbers we cannot back.
  */
 export const ProductsPage: React.FC = () => {

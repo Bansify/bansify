@@ -3,9 +3,9 @@ export const COMPANY_INFO = {
   domain: 'bansify.com',
   legalName: 'Bansify Private Limited',
   tagline: 'Digital Solutions for Indian Businesses & Sovereign Tech Platforms',
-  slogan: 'Empowering Indian Businesses & Building Sovereign Tech — Aatmanirbhar Bharat',
+  slogan: 'Empowering Indian Businesses & Building Sovereign Tech - Aatmanirbhar Bharat',
   shortDescription:
-    'One Bansify Account for everything. Access Mail, Drive, Meet, Store, Tube, GrixChat, Indogram, Browser, Education, AI Studio and the full Bansify ecosystem — with docs, guides and direct product links.',
+    'One Bansify Account for everything. Access Mail, Drive, Meet, Store, Tube, GrixChat, Indogram, Browser, Education, AI Studio and the full Bansify ecosystem - with docs, guides and direct product links.',
   foundedYear: '2023',
   headquarters: 'Jaipur, Rajasthan, India',
   phone: '+91 73399 04665',

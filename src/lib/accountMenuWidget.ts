@@ -1,5 +1,5 @@
 /**
- * Bansify Website — Account switcher (port of drive's accountMenuWidget)
+ * Bansify Website - Account switcher (port of drive's accountMenuWidget)
  * Same Google-style sheet that Mail/Drive use, hosted at accounts.bansify.com/widget/account-menu.js
  * Falls back to inline shadow-DOM sheet when widget unreachable/offline.
  */

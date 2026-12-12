@@ -20,9 +20,9 @@ plus a README with the usage rules). Every asset on this site is generated from
 | `favicon.ico` | 16+32+48 | multi-size ICO |
 | `apple-touch-icon.png`, `apple-touch-icon-180x180.png` | 180 | full-bleed plate, mark inset |
 | `icon-192x192.png`, `icon-512x512.png` | 192/512 | downscaled |
-| `assets/logo.png`, `assets/icon-192/512(.png)`, `assets/apple-touch-icon.png` | — | downscaled / full-bleed plate |
-| `assets/icons/icon-{48,72,96,144,192,384,512}.png` | — | downscaled |
-| `assets/icons/icon-*-maskable.png` | — | full-bleed plate, mark at 72% (safe zone) |
+| `assets/logo.png`, `assets/icon-192/512(.png)`, `assets/apple-touch-icon.png` | - | downscaled / full-bleed plate |
+| `assets/icons/icon-{48,72,96,144,192,384,512}.png` | - | downscaled |
+| `assets/icons/icon-*-maskable.png` | - | full-bleed plate, mark at 72% (safe zone) |
 | `logo.svg` | 512 | vector container embedding the exact artwork |
 
 ## Rules

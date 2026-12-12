@@ -1,5 +1,5 @@
 /*
- * Bansify shell for the Accounts dashboard — the same five cards as bansify.com, Mail
+ * Bansify shell for the Accounts dashboard - the same five cards as bansify.com, Mail
  * and AI: rail, search pill + social card, content, app dock. The dashboard's own app
  * bar and sidebar stay in the DOM (their JavaScript keeps driving them) but are hidden
  * on desktop; everything the user sees is these cards.
