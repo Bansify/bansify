@@ -62,7 +62,7 @@ type PageMeta = {
 // Exhaustive per-route meta - 55-60 char titles, 150-160 char descriptions, brand included
 const PAGE_META: Record<string, PageMeta> = {
   home: {
-    title: 'Bansify - Official Website | Sovereign Software from India',
+    title: 'Bansify',
     description:
       'Official site of Bansify - Jaipur-based sovereign collective. One account for Mail, Drive, Meet, Store, Tube, GrixChat, Indogram, Browser, Education, AI & Docs.',
     keywords:
@@ -70,7 +70,7 @@ const PAGE_META: Record<string, PageMeta> = {
     breadcrumbs: [{ name: 'Home', path: '/' }],
   },
   ecosystem: {
-    title: 'Bansify Ecosystem - All Products & Direct Links | Bansify',
+    title: 'Bansify Ecosystem',
     description:
       'Browse the full Bansify ecosystem - Accounts, Mail, Drive, Meet, Tube, Browser, GrixChat, Indogram, Launcher, Education, AI & more with live links.',
     keywords:
@@ -85,7 +85,7 @@ const PAGE_META: Record<string, PageMeta> = {
     },
   },
   products: {
-    title: 'Products - Browser, GrixChat, Indogram | Bansify',
+    title: 'Bansify Products',
     description:
       'Sovereign apps by Bansify: Browser (11.8 MB, 75% less RAM), GrixChat (<15ms), Indogram (200k members) plus Mail, Drive, Meet & Tube.',
     keywords:
@@ -96,7 +96,7 @@ const PAGE_META: Record<string, PageMeta> = {
     ],
   },
   solutions: {
-    title: 'Solutions - School ERP, Restaurant POS & Enterprise | Bansify',
+    title: 'Bansify Solutions',
     description:
       'Solutions for Bharat: School ERP, Restaurant POS & ordering, Kirana billing & Khata, Business CRM & custom sovereign browser engines.',
     keywords:
@@ -107,7 +107,7 @@ const PAGE_META: Record<string, PageMeta> = {
     ],
   },
   docs: {
-    title: 'Docs - Developer Documentation | Bansify',
+    title: 'Bansify Docs',
     description:
       'Bansify developer docs: Accounts OAuth PKCE, Mail REST, Tube web, GrixChat, Meet, Cloudflare deploy - source-cited guides.',
     keywords:
@@ -118,7 +118,7 @@ const PAGE_META: Record<string, PageMeta> = {
     ],
   },
   company: {
-    title: 'Company - Leadership & Aatmanirbhar Mission | Bansify',
+    title: 'Bansify Company',
     description:
       'About Bansify: mission to build sovereign tech for India. Leadership by Pawan Bansify & CEO Yuvkesh Meena from Jaipur, Rajasthan.',
     keywords:
@@ -129,7 +129,7 @@ const PAGE_META: Record<string, PageMeta> = {
     ],
   },
   contact: {
-    title: 'Contact - Talk to Bansify | Support & Business',
+    title: 'Bansify Contact',
     description:
       'Contact Bansify: contact@bansify.com, +91 73399 04665 WhatsApp/Call. Business, support, help & media desks - reply in 2-4 hours.',
     keywords:
