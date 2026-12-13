@@ -28,6 +28,34 @@ export const CompanyPage: React.FC<{ onNavigate: (p: string) => void }> = ({ onN
       <div className="mt-8 text-xs text-zinc-500 dark:text-zinc-500 text-center">
         12 specialists • founded 2023 • Aatmanirbhar Bharat • <a href="https://github.com/Bansify" target="_blank" rel="noreferrer" className="text-[#0494f4] hover:underline">GitHub</a>
       </div>
+
+      <section className="mt-10 max-w-2xl mx-auto">
+        <h2 className="text-lg font-bold text-zinc-900 dark:text-white">What we build</h2>
+        <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+          Bansify builds consumer cloud software from Jaipur: an identity that every app shares, a
+          webmail for your own domain, cloud storage, video meetings, an AI workspace, a browser for
+          Android phones and TVs, and an Android app store where every build is SHA-256 checked.
+        </p>
+        <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+          The point is not to add one more app. It is to give Indian users a complete set of everyday
+          tools that answer to Indian law and Indian users, and to publish the source so anyone can
+          check the claim or run the stack themselves.
+        </p>
+
+        <h2 className="mt-6 text-lg font-bold text-zinc-900 dark:text-white">How we work</h2>
+        <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+          Every product is built in the open on GitHub, ships from the same account system, and is
+          reviewed before release. Android builds are signed release APKs, not repackaged binaries, and
+          each one is published on its project's release page.
+        </p>
+
+        <h2 className="mt-6 text-lg font-bold text-zinc-900 dark:text-white">Who runs it</h2>
+        <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+          The founders, engineers and marketing leads each have a public page describing exactly what
+          they own and what they do not, at{" "}
+          <a href="https://leadership.bansify.com" className="text-[#0494f4] hover:underline">leadership.bansify.com</a>.
+        </p>
+      </section>
     </div>
   );
 };
