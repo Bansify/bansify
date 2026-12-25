@@ -215,7 +215,7 @@ function RouteFallback() {
   return (
     <div className="flex items-center justify-center py-24" role="status" aria-live="polite">
       <span className="sr-only">Loading page…</span>
-      <div className="w-6 h-6 border-2 border-zinc-300 dark:border-zinc-700 border-t-[#0494f4] rounded-full animate-spin" />
+      <div className="w-7 h-7 border-2 border-[var(--bs-subcard-highest)] border-t-[var(--bs-brand-ink)] rounded-full animate-spin" />
     </div>
   );
 }
@@ -382,7 +382,7 @@ function AppContent() {
   );
 
   return (
-    <div className="h-screen supports-[height:100dvh]:h-[100dvh] bg-white dark:bg-zinc-950 text-zinc-900 dark:text-zinc-100 selection:bg-[#0494f4]/25 selection:text-[#0494f4] flex flex-col font-sans overflow-hidden">
+    <div className="h-screen supports-[height:100dvh]:h-[100dvh] bg-[var(--bs-canvas)] text-[var(--bs-ink)] selection:bg-[var(--bs-brand-soft)] selection:text-[var(--bs-brand-ink)] flex flex-col font-sans overflow-hidden">
       <main className="flex-1 min-h-0">
         <ErrorBoundary>
         {isHome ? (

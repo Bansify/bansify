@@ -33,6 +33,17 @@ plus a README with the usage rules). Every asset on this site is generated from
 - Maskable icons need the mark inside the inner 80%; the launcher/store crops the rest.
 - The wordmark in the navbar is text, not part of the image.
 
+## UI Palette (`Bansify/accounts` Expressive Material You)
+
+While the official logo PNG master assets retain their original `#0494F4` plate mark,
+the application interface uses the `Bansify/accounts` Expressive Material You palette:
+
+- **Primary Accent:** `#4b46c8` (hover `#3e39b3` light / `#5c57d6` dark; dark-mode text accent `#c2c0ff`)
+- **Light Surfaces:** `#f7f5fa` canvas, `#f1eff7` drawer/low, `#eceaf3` card, `#e4e1ec` hover, `#ddd9e7` highest
+- **Dark Surfaces:** `#121118` canvas, `#1b1a22` drawer/low, `#201e28` card, `#2a2833` hover, `#35333e` highest
+- **Pastel Accents:** Blue (`#d3e2fc`), Purple (`#e8d5fc`), Mint (`#cdefd8`), Peach (`#f3ddc4`), Cyan (`#cdeaf4`), Rose (`#f6d4e3`)
+- **Typography:** `Space Grotesk` across display, UI, and tabular numeric readouts.
+
 ## Changing the logo later
 
 1. Replace the master set in `Bansify/storage`.

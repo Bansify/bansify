@@ -4,20 +4,19 @@ import { ChevronRight, Home } from 'lucide-react';
 type Crumb = { name: string; path?: string };
 
 export const Breadcrumbs: React.FC<{ items: Crumb[]; onNavigate?: (path: string) => void }> = ({ items, onNavigate }) => {
-  // Always prepend Home unless already present
   const full = items[0]?.name === 'Home' ? items : [{ name: 'Home', path: '/' }, ...items];
   return (
-    <nav aria-label="Breadcrumb" className="mb-4 sm:mb-6">
-      <ol className="flex flex-wrap items-center gap-1.5 text-[11px] sm:text-xs text-zinc-500 dark:text-zinc-400">
+    <nav aria-label="Breadcrumb" className="mb-4">
+      <ol className="flex flex-wrap items-center gap-1.5 text-[12.5px] text-[var(--bs-muted)]">
         {full.map((c, i) => {
           const isLast = i === full.length - 1;
           const isHome = c.name === 'Home';
           return (
             <li key={c.name + i} className="flex items-center gap-1.5">
-              {i > 0 && <ChevronRight className="w-3 h-3 text-zinc-400 shrink-0" />}
+              {i > 0 && <ChevronRight className="w-3.5 h-3.5 text-[var(--bs-outline)] shrink-0" />}
               {isLast || !c.path ? (
-                <span className="font-semibold text-zinc-900 dark:text-zinc-200 flex items-center gap-1" aria-current="page">
-                  {isHome ? <Home className="w-3 h-3" /> : null}
+                <span className="font-medium text-[var(--bs-ink)] flex items-center gap-1" aria-current="page">
+                  {isHome ? <Home className="w-3.5 h-3.5" /> : null}
                   {c.name}
                 </span>
               ) : (
@@ -29,9 +28,9 @@ export const Breadcrumbs: React.FC<{ items: Crumb[]; onNavigate?: (path: string)
                     e.preventDefault();
                     onNavigate(c.path!);
                   }}
-                  className="hover:text-[#0494f4] hover:underline flex items-center gap-1 text-left"
+                  className="hover:text-[var(--bs-brand-ink)] hover:underline flex items-center gap-1 text-left transition-colors"
                 >
-                  {isHome ? <Home className="w-3 h-3" /> : null}
+                  {isHome ? <Home className="w-3.5 h-3.5" /> : null}
                   {c.name}
                 </a>
               )}

@@ -18,11 +18,18 @@ function getSystemIsDark(): boolean {
 
 function applyTheme(isDark: boolean) {
   const root = document.documentElement;
+  const theme = isDark ? 'dark' : 'light';
   root.classList.remove('light', 'dark');
-  root.classList.add(isDark ? 'dark' : 'light');
-  root.style.colorScheme = isDark ? 'dark' : 'light';
+  root.classList.add(theme);
+  root.setAttribute('data-theme', theme);
+  root.style.colorScheme = theme;
+  if (document.body) {
+    document.body.classList.remove('light', 'dark');
+    document.body.classList.add(theme);
+  }
   try {
-    localStorage.setItem('gothwad-theme', isDark ? 'dark' : 'light');
+    localStorage.setItem('gothwad-theme', theme);
+    localStorage.setItem('bs-theme', theme);
   } catch {}
 }
 

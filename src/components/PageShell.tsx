@@ -48,14 +48,21 @@ export const PageShell: React.FC<{
         onNavigate(id);
       }}
       panelFooter={
-        <div className="text-[11px] text-zinc-500 dark:text-zinc-500 leading-relaxed">
+        <div className="text-[12px] text-[var(--bs-muted)] leading-relaxed">
           {signedIn && account ? (
             <>
-              Signed in as <span className="font-semibold text-zinc-700 dark:text-zinc-300">{account.name || account.username}</span>
+              Signed in as{' '}
+              <span className="font-semibold text-[var(--bs-ink)]">
+                {account.name || account.username}
+              </span>
             </>
           ) : (
             <>
-              <button type="button" onClick={openAccountCentre} className="text-[#0494f4] hover:underline font-medium cursor-pointer">
+              <button
+                type="button"
+                onClick={openAccountCentre}
+                className="text-[var(--bs-brand-ink)] hover:underline font-semibold cursor-pointer"
+              >
                 Sign in with Bansify
               </button>{' '}
               to sync across apps

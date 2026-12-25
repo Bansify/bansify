@@ -9,7 +9,7 @@ Official website for **Bansify** - India's sovereign software collective.
 - **Official portal:** Everything Bansify in one place. One Bansify Account unlocks Mail, Drive, Meet, Store, Tube, GrixChat, Indogram, Browser, Education, AI Studio, Docs and CEO.
 - **Ecosystem directory:** All 25+ products with direct subdomain links (`{host}.bansify.com`), category filters and GitHub source links.
 - **Product access hub:** Every card has a live “Open” button and a “Source” link - just like the Docs portal.
-- **Same design language:** Matches `gothwadtech` (corporate) and `docs` (developer portal) repos - zinc + `#0494f4` brand, light/dark theme, responsive.
+- **Same design language:** Matches `Bansify/accounts` Expressive Material You UI — tonal lavender-slate surfaces (`#f7f5fa` light / `#121118` dark), indigo accent (`#4b46c8` / `#c2c0ff`), `Space Grotesk` typography, scalloped badges, connected list groups, light/dark theme, responsive.
 
 ## 🗺️ Routes
 

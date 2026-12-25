@@ -72,36 +72,36 @@ export const Navbar: React.FC<NavbarProps> = ({ activePage, onNavigate }) => {
   const signInHref = buildSignInUrl(typeof window !== 'undefined' ? window.location.href : 'https://bansify.com');
 
   return (
-    <header className="fixed top-0 inset-x-0 z-40 bg-white dark:bg-zinc-950 border-b border-zinc-200/0 dark:border-zinc-800/0">
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 h-14 flex items-center justify-between gap-4">
+    <header className="fixed top-0 inset-x-0 z-40 bg-[var(--bs-canvas)]/90 backdrop-blur-md border-b border-[var(--bs-subborder)]">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-6">
         <div className="flex items-center gap-4">
           {!isHome && (
-            <NavAnchor page="home" onNavigate={onNavigate} className="flex items-center gap-2" ariaLabel="Bansify home">
+            <NavAnchor page="home" onNavigate={onNavigate} className="flex items-center gap-2 whitespace-nowrap shrink-0" ariaLabel="Bansify home">
               <Logo size="sm" imageSrc="/assets/brand/logo.png" />
             </NavAnchor>
           )}
-          <nav className="hidden sm:flex items-center gap-4 text-[13px] text-zinc-600 dark:text-zinc-400">
-            <NavAnchor page="company" onNavigate={onNavigate} className="hover:underline">About</NavAnchor>
-            <a href="https://store.bansify.com" target="_blank" rel="noreferrer" className="hover:underline">Store</a>
+          <nav className="hidden sm:flex items-center gap-4 text-[13.5px] font-medium text-[var(--bs-muted)]">
+            <NavAnchor page="company" onNavigate={onNavigate} className="hover:text-[var(--bs-ink)] hover:underline whitespace-nowrap shrink-0 transition-colors">About</NavAnchor>
+            <a href="https://store.bansify.com" target="_blank" rel="noreferrer" className="hover:text-[var(--bs-ink)] hover:underline whitespace-nowrap shrink-0 transition-colors">Store</a>
           </nav>
         </div>
 
-        <nav className="flex items-center gap-1 sm:gap-3 text-[13px]">
-          <NavAnchor page="ecosystem" onNavigate={onNavigate} className="hidden sm:inline hover:underline text-zinc-700 dark:text-zinc-300">Ecosystem</NavAnchor>
-          <NavAnchor page="products" onNavigate={onNavigate} className="hidden sm:inline hover:underline text-zinc-700 dark:text-zinc-300">Products</NavAnchor>
-          <NavAnchor page="docs" onNavigate={onNavigate} className="hidden sm:inline hover:underline text-zinc-700 dark:text-zinc-300">Docs</NavAnchor>
-          <a href="https://github.com/Bansify" target="_blank" rel="noreferrer" className="hidden sm:inline-flex items-center gap-1 hover:underline text-zinc-700 dark:text-zinc-300">GitHub</a>
+        <nav className="flex items-center gap-2 sm:gap-4 text-[13.5px] font-medium">
+          <NavAnchor page="ecosystem" onNavigate={onNavigate} className="hidden sm:inline hover:text-[var(--bs-ink)] hover:underline text-[var(--bs-muted)] whitespace-nowrap shrink-0 transition-colors">Ecosystem</NavAnchor>
+          <NavAnchor page="products" onNavigate={onNavigate} className="hidden sm:inline hover:text-[var(--bs-ink)] hover:underline text-[var(--bs-muted)] whitespace-nowrap shrink-0 transition-colors">Products</NavAnchor>
+          <NavAnchor page="docs" onNavigate={onNavigate} className="hidden sm:inline hover:text-[var(--bs-ink)] hover:underline text-[var(--bs-muted)] whitespace-nowrap shrink-0 transition-colors">Docs</NavAnchor>
+          <a href="https://github.com/Bansify" target="_blank" rel="noreferrer" className="hidden sm:inline-flex items-center gap-1 hover:text-[var(--bs-ink)] hover:underline text-[var(--bs-muted)] whitespace-nowrap shrink-0 transition-colors">GitHub</a>
 
-          {/* Auth-aware right end: Google rule - Sign in only when anonymous, else avatar */}
+          {/* Auth-aware right end: Sign in only when anonymous, else scalloped avatar */}
           {loading ? (
-            <span className="w-8 h-8 rounded-full bg-zinc-100 dark:bg-zinc-800 animate-pulse" aria-hidden="true" />
+            <span className="bs-scallop-mask w-9 h-9 bg-[var(--bs-subcard)] animate-pulse" aria-hidden="true" />
           ) : authenticated && data?.user ? (
             <button
               ref={avatarBtnRef}
               onClick={handleAvatarClick}
-              className="w-8 h-8 rounded-full overflow-hidden flex items-center justify-center text-xs font-bold text-white cursor-pointer ring-1 ring-zinc-200 dark:ring-zinc-700 hover:ring-zinc-300 transition-all shrink-0"
+              className="bs-scallop-mask w-9 h-9 overflow-hidden flex items-center justify-center text-xs font-semibold text-white cursor-pointer hover:brightness-110 transition-all shrink-0"
               style={{
-                background: data.user.avatarUrl ? '#e5e7eb' : avatarColorFor(data.user.email || data.user.username || data.user.name || 'u'),
+                background: data.user.avatarUrl ? '#e4e1ec' : avatarColorFor(data.user.email || data.user.username || data.user.name || 'u'),
               }}
               aria-label="Bansify Account"
             >
@@ -114,7 +114,7 @@ export const Navbar: React.FC<NavbarProps> = ({ activePage, onNavigate }) => {
           ) : (
             <a
               href={signInHref}
-              className="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#0494f4] hover:bg-[#0077cd] text-white text-xs sm:text-sm font-medium transition-colors"
+              className="inline-flex items-center justify-center gap-1.5 px-5 py-2 rounded-full bg-[var(--bs-brand)] hover:bg-[var(--bs-brand-hover)] text-white text-[13.5px] font-semibold whitespace-nowrap shrink-0 transition-colors"
             >
               Sign in
             </a>

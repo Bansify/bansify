@@ -49,9 +49,14 @@ component change.
 
 ## Theme
 
-`src/context/ThemeContext.tsx` provides light/dark; the palette is zinc plus the brand blue
-`#0494f4`, applied through Tailwind 4 utilities in `src/index.css`. No inline hex in
-components.
+`src/context/ThemeContext.tsx` provides light/dark mode and keeps `html.dark`/`light`,
+`data-theme`, and `body.dark`/`light` in sync. The palette and geometry match
+`Bansify/accounts` Expressive Material You (`src/index.css`):
+
+- **Light:** canvas `#f7f5fa`, tonal cards `#eceaf3` / `#e4e1ec`, ink `#1c1b22`, muted `#53515e`, brand `#4b46c8`.
+- **Dark:** canvas `#121118`, tonal cards `#201e28` / `#2a2833`, ink `#e6e3ee`, muted `#c7c4d3`, brand fill `#4b46c8`, brand ink `#c2c0ff`.
+- **Expressive pastel containers:** Blue (`#d3e2fc`/`#0d3d7a`), Purple (`#e8d5fc`/`#4b1c80`), Mint (`#cdefd8`/`#115c2d`), Peach (`#f3ddc4`/`#63380a`), Cyan (`#cdeaf4`/`#0c5166`), Rose (`#f6d4e3`/`#741945`).
+- **Motifs:** `Space Grotesk`, scalloped icon/avatar masks (`.bs-scallop-mask` / `.bs-scallop-badge`), corner scallop decorations, and connected list rows (`.bs-group-list` / `.bs-group-row`).
 
 ## Account
 

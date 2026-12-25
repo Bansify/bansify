@@ -1,73 +1,346 @@
 @import "tailwindcss";
 
-@custom-variant dark (&:where(.dark, .dark *));
+@custom-variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
 
 @theme {
-  --color-brand-50: #eef8ff;
-  --color-brand-100: #d8efff;
-  --color-brand-200: #bae3ff;
-  --color-brand-300: #8bd3ff;
-  --color-brand-400: #54baff;
-  --color-brand-500: #0494f4;
-  --color-brand-600: #0077cd;
-  --color-brand-700: #005fa7;
-  --color-brand-800: #045089;
-  --color-brand-900: #0a4372;
-  --color-brand-950: #062b4c;
-  --color-brand: #0494f4;
+  /* Expressive Material You brand palette (synced with Bansify/accounts) */
+  --color-brand-50: #f2f1fc;
+  --color-brand-100: #e3dfff;
+  --color-brand-200: #c2c0ff;
+  --color-brand-300: #a09cff;
+  --color-brand-400: #7873ea;
+  --color-brand-500: #4b46c8;
+  --color-brand-600: #3e39b3;
+  --color-brand-700: #322d99;
+  --color-brand-800: #26227a;
+  --color-brand-900: #1d1779;
+  --color-brand-950: #120e4d;
+  --color-brand: #4b46c8;
 
-  --color-zinc-950: #212121;
-  --color-zinc-900: #2a2a2a;
-  --color-zinc-850: #303030;
-  --color-zinc-800: #333333;
-  --color-zinc-700: #3c4043;
-  --color-zinc-600: #5f6368;
-  --color-zinc-500: #80868b;
-  --color-zinc-400: #9aa0a6;
-  --color-zinc-300: #bdc1c6;
-  --color-zinc-200: #dadce0;
-  --color-zinc-100: #f1f3f4;
-  --color-zinc-50: #f8f9fa;
+  /* Expressive neutral surface scale */
+  --color-zinc-50: #f7f5fa;
+  --color-zinc-100: #eceaf3;
+  --color-zinc-200: #e4e1ec;
+  --color-zinc-300: #d0ccd9;
+  --color-zinc-400: #918e9e;
+  --color-zinc-500: #7a7787;
+  --color-zinc-600: #53515e;
+  --color-zinc-700: #464452;
+  --color-zinc-800: #2a2833;
+  --color-zinc-850: #201e28;
+  --color-zinc-900: #1b1a22;
+  --color-zinc-950: #121118;
+
+  --font-sans: 'Space Grotesk', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: 'Space Grotesk', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: 'Space Grotesk', ui-sans-serif, system-ui, -apple-system, sans-serif;
 }
 
-:root {
-  --primary-brand: #0494f4;
+/* =============================================================================
+   BANSIFY ACCOUNTS DESIGN SYSTEM — EXPRESSIVE MATERIAL YOU TOKENS
+   Synced directly with Bansify/accounts (src/styles/variables.css & shell.css)
+   ============================================================================= */
+
+:root,
+[data-theme='light'],
+html.light {
+  --bg: #f7f5fa;
+  --bg-panel: #eceaf3;
+  --bg-elevated: #f1eff7;
+  --bg-input: #ffffff;
+  --bg-hover: #e4e1ec;
+  --surface: #eceaf3;
+  --surface-dim: #e8e5f0;
+  --surface-bright: #ffffff;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #f1eff7;
+  --surface-container: #eceaf3;
+  --surface-container-high: #e4e1ec;
+  --surface-container-highest: #ddd9e7;
+  --chip: #e4e1ec;
+  --border: #d0ccd9;
+  --border-subtle: rgba(122, 119, 135, 0.16);
+  --border-faint: rgba(122, 119, 135, 0.12);
+  --border-strong: #7a7787;
+  --text: #1c1b22;
+  --text-muted: #53515e;
+  --text-faint: #7a7787;
+  --accent: #4b46c8;
+  --accent-hover: #3e39b3;
+  --accent-soft: rgba(75, 70, 200, 0.12);
+  --accent-border: rgba(75, 70, 200, 0.35);
+  --accent-on: #ffffff;
+  --primary-container: #4b46c8;
+  --on-primary-container: #ffffff;
+
+  /* Expressive Pastel Containers (used across scallop badges, tiles & hero cards) */
+  --card-blue: #d3e2fc;
+  --on-card-blue: #0d3d7a;
+  --card-purple: #e8d5fc;
+  --on-card-purple: #4b1c80;
+  --card-cyan: #cdeaf4;
+  --on-card-cyan: #0c5166;
+  --card-peach: #f3ddc4;
+  --on-card-peach: #63380a;
+  --card-mint: #cdefd8;
+  --on-card-mint: #115c2d;
+  --card-rose: #f6d4e3;
+  --on-card-rose: #741945;
+
+  /* Semantic tokens */
+  --success: #1a7f42;
+  --success-soft: rgba(26, 127, 66, 0.12);
+  --danger: #ba1a1a;
+  --danger-soft: rgba(186, 26, 26, 0.1);
+  --warning: #b25e09;
+  --warning-soft: rgba(178, 94, 9, 0.12);
+
+  /* Shell aliases matching Bansify/accounts */
+  --bs-canvas: #f7f5fa;
+  --bs-card: #eceaf3;
+  --bs-subcard: #eceaf3;
+  --bs-subcard-low: #f1eff7;
+  --bs-subcard-high: #e4e1ec;
+  --bs-subcard-highest: #ddd9e7;
+  --bs-border: rgba(122, 119, 135, 0.16);
+  --bs-subborder: rgba(122, 119, 135, 0.12);
+  --bs-ink: #1c1b22;
+  --bs-muted: #53515e;
+  --bs-outline: #7a7787;
+  --bs-pill: #e4e1ec;
+  --bs-pill-hover: #ddd9e7;
+  --bs-brand: #4b46c8;
+  --bs-brand-hover: #3e39b3;
+  --bs-brand-ink: #4b46c8;
+  --bs-brand-on: #ffffff;
+  --bs-brand-soft: rgba(75, 70, 200, 0.12);
+
+  /* Signature Expressive Scallop Shape */
+  --scallop-svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='black' d='M50,4 C57,4 60,11 67,13 C74,15 80,10 85,17 C90,24 86,31 89,38 C92,45 97,47 96,54 C95,61 88,63 85,70 C82,77 86,83 80,88 C74,93 67,89 60,92 C53,95 51,98 44,96 C37,94 36,88 29,86 C22,84 16,88 11,82 C6,76 10,69 7,62 C4,55 2,52 4,45 C6,38 12,37 14,30 C16,23 11,17 18,12 C25,7 32,11 39,8 C46,5 43,4 50,4 Z'/%3E%3C/svg%3E");
+
+  --radius: 16px;
+  --radius-sm: 6px;
+  --radius-lg: 24px;
+  --radius-card: 24px;
+  --radius-pill: 9999px;
+  --shadow: 0 10px 30px rgba(28, 27, 34, 0.12), 0 2px 8px rgba(28, 27, 34, 0.06);
+  --shadow-soft: 0 2px 10px rgba(28, 27, 34, 0.07);
+  --font: 'Space Grotesk', sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+  --mono: 'Space Grotesk', sans-serif;
+  --primary-brand: #4b46c8;
 }
 
+[data-theme='dark'],
 html.dark,
-html.dark body {
-  background-color: #212121 !important;
-  color: #e8eaed !important;
+body.dark {
+  --bg: #121118;
+  --bg-panel: #201e28;
+  --bg-elevated: #1b1a22;
+  --bg-input: #1b1a22;
+  --bg-hover: #2a2833;
+  --surface: #201e28;
+  --surface-dim: #121118;
+  --surface-bright: #383641;
+  --surface-container-lowest: #0d0c12;
+  --surface-container-low: #1b1a22;
+  --surface-container: #201e28;
+  --surface-container-high: #2a2833;
+  --surface-container-highest: #35333e;
+  --chip: #2a2833;
+  --border: #464452;
+  --border-subtle: rgba(199, 196, 211, 0.1);
+  --border-faint: rgba(199, 196, 211, 0.07);
+  --border-strong: #918e9e;
+  --text: #e6e3ee;
+  --text-muted: #c7c4d3;
+  --text-faint: #918e9e;
+  --accent: #c2c0ff;
+  --accent-hover: #d7d5ff;
+  --accent-soft: rgba(194, 192, 255, 0.14);
+  --accent-border: rgba(194, 192, 255, 0.38);
+  --accent-on: #1d1779;
+  --primary-container: #4b46c8;
+  --on-primary-container: #ffffff;
+
+  --success: #81c995;
+  --success-soft: rgba(129, 201, 149, 0.14);
+  --danger: #ffb4ab;
+  --danger-soft: rgba(147, 0, 10, 0.35);
+  --warning: #ffb885;
+  --warning-soft: rgba(255, 184, 133, 0.14);
+
+  /* Shell aliases matching Bansify/accounts */
+  --bs-canvas: #121118;
+  --bs-card: #201e28;
+  --bs-subcard: #201e28;
+  --bs-subcard-low: #1b1a22;
+  --bs-subcard-high: #2a2833;
+  --bs-subcard-highest: #35333e;
+  --bs-border: rgba(199, 196, 211, 0.1);
+  --bs-subborder: rgba(199, 196, 211, 0.07);
+  --bs-ink: #e6e3ee;
+  --bs-muted: #c7c4d3;
+  --bs-outline: #918e9e;
+  --bs-pill: #2a2833;
+  --bs-pill-hover: #35333e;
+  --bs-brand: #4b46c8;
+  --bs-brand-hover: #5c57d6;
+  --bs-brand-ink: #c2c0ff;
+  --bs-brand-on: #ffffff;
+  --bs-brand-soft: rgba(194, 192, 255, 0.14);
+
+  --shadow: 0 14px 38px rgba(0, 0, 0, 0.52), 0 4px 12px rgba(0, 0, 0, 0.34);
+  --shadow-soft: 0 4px 14px rgba(0, 0, 0, 0.36);
 }
 
-html.light,
-html.light body {
-  background-color: #ffffff !important;
-  color: #202124 !important;
+html,
+body {
+  background-color: var(--bs-canvas);
+  color: var(--bs-ink);
+  font-family: var(--font);
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 * {
   -webkit-tap-highlight-color: transparent;
 }
 
-body {
-  will-change: auto;
-  font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+h1, h2, h3, h4, button, input, select, textarea, summary {
+  font-family: var(--font-display);
 }
 
-h1,h2,h3 {
-  font-family: 'Space Grotesk', sans-serif;
+::selection {
+  background: var(--bs-brand-soft);
+  color: var(--bs-brand-ink);
 }
 
-/* scrollbar */
+:focus-visible {
+  outline: 2px solid var(--bs-brand-ink);
+  outline-offset: 2px;
+}
+
+/* Signature Expressive Material You scallop mask helper */
+.bs-scallop-mask {
+  -webkit-mask: var(--scallop-svg) no-repeat center / contain;
+  mask: var(--scallop-svg) no-repeat center / contain;
+}
+
+.bs-scallop-badge {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  isolation: isolate;
+}
+
+.bs-scallop-badge::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: var(--scallop-bg, var(--card-blue));
+  -webkit-mask: var(--scallop-svg) no-repeat center / contain;
+  mask: var(--scallop-svg) no-repeat center / contain;
+  z-index: -1;
+}
+
+/* Expressive decorative corner scallop shape (mirrors Bansify/accounts shell & cards) */
+.bs-corner-scallop {
+  position: relative;
+  overflow: hidden;
+}
+
+.bs-corner-scallop::after {
+  content: '';
+  position: absolute;
+  right: -28px;
+  bottom: -36px;
+  width: 140px;
+  height: 140px;
+  background-color: var(--scallop-decor-color, var(--bs-ink));
+  opacity: 0.045;
+  pointer-events: none;
+  -webkit-mask: var(--scallop-svg) no-repeat center / contain;
+  mask: var(--scallop-svg) no-repeat center / contain;
+}
+
+.bs-corner-scallop-top::before {
+  content: '';
+  position: absolute;
+  top: -32px;
+  right: -40px;
+  width: 184px;
+  height: 184px;
+  background-color: var(--bs-ink);
+  opacity: 0.045;
+  pointer-events: none;
+  -webkit-mask: var(--scallop-svg) no-repeat center / contain;
+  mask: var(--scallop-svg) no-repeat center / contain;
+}
+
+/* Connected grouped list rows (Material You Expressive signature from Bansify/accounts) */
+.bs-group-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.bs-group-row {
+  background: var(--bs-subcard);
+  border-radius: 4px;
+  transition: background-color 0.14s ease, transform 0.14s ease;
+}
+
+.bs-group-row:first-child {
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+.bs-group-row:last-child {
+  border-bottom-left-radius: 20px;
+  border-bottom-right-radius: 20px;
+}
+
+.bs-group-row:only-child {
+  border-radius: 20px;
+}
+
+.bs-group-row:hover {
+  background: var(--bs-subcard-high);
+}
+
+/* Pastel badge tone classes matching Bansify/accounts */
+.tone-blue { --scallop-bg: var(--card-blue); color: var(--on-card-blue); }
+.tone-purple { --scallop-bg: var(--card-purple); color: var(--on-card-purple); }
+.tone-mint { --scallop-bg: var(--card-mint); color: var(--on-card-mint); }
+.tone-peach { --scallop-bg: var(--card-peach); color: var(--on-card-peach); }
+.tone-cyan { --scallop-bg: var(--card-cyan); color: var(--on-card-cyan); }
+.tone-rose { --scallop-bg: var(--card-rose); color: var(--on-card-rose); }
+
+/* Thin scrollbar matching Bansify/accounts */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
 }
+::-webkit-scrollbar-track {
+  background: transparent;
+}
 ::-webkit-scrollbar-thumb {
-  background: #dadce0;
+  background: rgba(145, 142, 158, 0.28);
   border-radius: 999px;
 }
-.dark ::-webkit-scrollbar-thumb {
-  background: #3c4043;
+::-webkit-scrollbar-thumb:hover {
+  background: var(--bs-outline);
+}
+
+/* Reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
