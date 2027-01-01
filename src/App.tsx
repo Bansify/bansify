@@ -62,7 +62,7 @@ type PageMeta = {
 // Exhaustive per-route meta - 55-60 char titles, 150-160 char descriptions, brand included
 const PAGE_META: Record<string, PageMeta> = {
   home: {
-    title: 'Bansify',
+    title: 'Bansify - Sovereign Software, Browser & AI from India',
     description:
       'Official site of Bansify - Jaipur-based sovereign collective. One account for Mail, Drive, Meet, Store, Tube, GrixChat, Indogram, Browser, Education, AI & Docs.',
     keywords:
@@ -70,7 +70,7 @@ const PAGE_META: Record<string, PageMeta> = {
     breadcrumbs: [{ name: 'Home', path: '/' }],
   },
   ecosystem: {
-    title: 'Bansify Ecosystem',
+    title: 'Bansify Ecosystem - Every Bansify App & Direct Link',
     description:
       'Browse the full Bansify ecosystem - Accounts, Mail, Drive, Meet, Tube, Browser, GrixChat, Indogram, Launcher, Education, AI & more with live links.',
     keywords:
@@ -85,7 +85,7 @@ const PAGE_META: Record<string, PageMeta> = {
     },
   },
   products: {
-    title: 'Bansify Products',
+    title: 'Bansify Products - Browser, Mail, Drive, Meet & AI Apps',
     description:
       'Sovereign apps by Bansify: Browser (11.8 MB, 75% less RAM), GrixChat (<15ms), Indogram (200k members) plus Mail, Drive, Meet & Tube.',
     keywords:
@@ -118,7 +118,7 @@ const PAGE_META: Record<string, PageMeta> = {
     ],
   },
   company: {
-    title: 'Bansify Company',
+    title: 'About Bansify - Company, Leadership & Mission in India',
     description:
       'About Bansify: mission to build sovereign tech for India. Leadership by Pawan Bansify & CEO Yuvkesh Meena from Jaipur, Rajasthan.',
     keywords:
